@@ -197,8 +197,7 @@ public func dictDateStringToDate(key: String, dict: DictListType) -> Date? {
     return StringToDate(dateString: theDateStr)
 }
 
-public func dictKeyToStr(key: String,
-                  dict: DictListType)->String
+public func dictKeyToStr(key: String, dict: DictListType)->String
 {
     return dict[key]?.strVal ?? ""
 }
