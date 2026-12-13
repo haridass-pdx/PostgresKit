@@ -120,6 +120,13 @@ public func getCurrentTimeString() -> String {
     return formatter.string(from: Date())
 }
 
+public func calculateAge(birthDate: Date) -> Int {
+    let calendar = Calendar.current
+    let ageComponents = calendar.dateComponents([.year], from: birthDate, to: Date())
+    return ageComponents.year ?? 0
+}
+
+
 /*public func StringToDate(dateString: String) -> Date? {
     let dateFormatter = DateFormatter()
     dateFormatter.dateFormat = "MM-dd-yyyy"
@@ -188,6 +195,12 @@ public func dictDateStringToDate(key: String, dict: DictListType) -> Date? {
     let theDateStr = dict[key]?.strVal ?? ""
     guard !theDateStr.isEmpty else { return nil }
     return StringToDate(dateString: theDateStr)
+}
+
+public func dictKeyToStr(key: String,
+                  dict: DictListType)->String
+{
+    return dict[key]?.strVal ?? ""
 }
 
 public func dictKeyToInt(key: String, dict: DictListType) -> Int {
