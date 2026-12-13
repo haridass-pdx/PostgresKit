@@ -114,6 +114,8 @@ public func getDateOptString(from date: Date?, formatStr: String = "MM-dd-yyyy")
     return dateFormatter.string(from: date)
 }
 
+
+
 public func getCurrentTimeString() -> String {
     let formatter = DateFormatter()
     formatter.dateFormat = "HH:mm"
