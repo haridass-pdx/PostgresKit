@@ -207,7 +207,7 @@ public func dictKeyToBool(key: String, dict: DictListType) -> Bool {
 
 public func dictKeyToStr(key: String, dict: DictListType) -> String {
     let dictValStr = dict[key]?.strVal ?? ""
-    return dictValStr
+    return  dictValStr
 }
 
 
