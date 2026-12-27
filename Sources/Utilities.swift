@@ -205,6 +205,12 @@ public func dictKeyToBool(key: String, dict: DictListType) -> Bool {
     return strToBool(str: dictValStr)
 }
 
+public func dictKeyToStr(key: String, dict: DictListType) -> String {
+    let dictValStr = dict[key]?.strVal ?? ""
+    return dictValStr
+}
+
+
 public func dataDictionaryIsEmpty(_ data: DictListType) -> Bool {
     for (_, value) in data {
         if !value.strVal.isEmpty { return false }
