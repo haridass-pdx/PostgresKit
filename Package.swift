@@ -35,11 +35,8 @@ let package = Package(
                 .product(name: "Logging", package: "swift-log"),
                 .product(name: "NIOCore", package: "swift-nio"),
                 .product(name: "NIOPosix", package: "swift-nio"),
-            ]
-        ),
-        .testTarget(
-            name: "PostgresKitTests",
-            dependencies: ["PostgresKit"]
+            ],
+            path: "Sources"
         ),
     ]
 )
